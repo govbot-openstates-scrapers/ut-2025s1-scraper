@@ -1,0 +1,13 @@
+{
+  "2026-12-05": {
+    "warning_count": 2,
+    "error_count": 1,
+    "skipped_count": 0,
+    "sample_warnings": [
+      "21:02:09 WARNING openstates: Duplicate entry in 'versions' - URL: https://le.utah.gov/Session/2025S1/bills/amended/AV_HB1005S01_2025-10-06_12-00-15.pdf",
+      "21:02:30 WARNING openstates: Duplicate entry in 'versions' - URL: https://le.utah.gov/Session/2025S1/bills/amended/AV_HJR101_2025-10-06_11-06-48.pdf"
+    ],
+    "failure_type": "NONE",
+    "error_summary": "  File \"/opt/openstates/openstates/scrapers/ut/__init__.py\", line 466, in get_session_list "
+  }
+}
